@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+*.user
+TestResults/
+e2e/
+
+# Fixture private e dati di lavoro: non pubblicare
+immagini_test/
+artefatti/
+gpr_data/

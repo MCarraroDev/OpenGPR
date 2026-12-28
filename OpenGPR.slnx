@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OpenGPR.App/OpenGPR.App.csproj" />
+    <Project Path="src/OpenGPR.Core/OpenGPR.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OpenGPR.Tests/OpenGPR.Tests.csproj" />
+  </Folder>
+</Solution>
